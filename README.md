@@ -1,2 +1,16 @@
-# winter-arc-2026
-python program to calculate total marks, average and grade for five subjects
+# Python Mini Project
+
+## About
+This is my second Python project.
+
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+## Programming Language
+Python 3
+
+## Learning Outcome
+I learned basic Python operations and conditional statements.
